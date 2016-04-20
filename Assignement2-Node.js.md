@@ -1,4 +1,4 @@
-**Introduction ** 
+**Introduction**
 
 Node.js is a JavaScript runtime environment which runs JavaScript on Chrome’s V8 JavaScript engine with a goal of providing an easy way to build scalable network programs efficiently.  
  
